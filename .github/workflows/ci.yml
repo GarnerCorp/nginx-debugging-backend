@@ -54,6 +54,9 @@ jobs:
           workload_identity_provider: "projects/552057127791/locations/global/workloadIdentityPools/github/providers/github"
           service_account: "container-builder@helical-crowbar-220917.iam.gserviceaccount.com"
       
+      - name: Configure Docker for Google Artifact Registry
+        run: gcloud auth configure-docker us-central1-docker.pkg.dev,us-east1-docker.pkg.dev,northamerica-northeast1-docker.pkg.dev --quiet
+
       - name: Get version
         id: get-version
         if: steps.checkout-protected.conclusion == 'skipped'

@@ -6,6 +6,7 @@ healthz
 jenkins
 Mailchimp
 nginx
+northamerica
 Sendgrid
 Twilio
 usr
